@@ -40,6 +40,7 @@ All entries are open source.
 
 ## MCP SDKs & servers
 
+- [Apex Platform Genome Radar](https://github.com/pjrpjr/apex-platform-genome-radar) - Zero-dependency MCP & Base Mainnet USDC x402 intelligence radar across Top 116 Agent-Native platforms, S/A/B launches, X video hooks & diff_feed.
 - [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) - Official Python SDK for building MCP servers and clients.
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) - Official TypeScript SDK for building MCP servers and clients.
 - [MCP C# SDK](https://github.com/modelcontextprotocol/csharp-sdk) - Official C# SDK for MCP, maintained with Microsoft.
