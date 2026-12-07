@@ -36,6 +36,7 @@ All entries are open source.
 - [x402](https://github.com/coinbase/x402) - Coinbase's HTTP-native payments protocol reviving the 402 "Payment Required" status for machine payments.
 - [a2a-x402](https://github.com/google-agentic-commerce/a2a-x402) - Extension bringing x402 payments to the A2A protocol so agents can pay for services.
 - [Stripe Agent Toolkit](https://github.com/stripe/ai) - Stripe's toolkit for adding payments and financial tools to AI agents.
+- [Openbuy](https://github.com/borjasolerme/Openbuy) - Merchant-side SDK that verifies agent signatures (Web Bot Auth, Visa TAP, Mastercard Agent Pay) and ACP, AP2 and UCP checkouts, applies spending limits, and signs a receipt for each payment.
 
 ## MCP SDKs & servers
 
