@@ -28,6 +28,7 @@ All entries are open source.
 - [NLWeb](https://github.com/nlweb-ai/NLWeb) - Reference implementation for turning websites into conversational, agent-queryable endpoints.
 - [WebMCP](https://github.com/webmachinelearning/webmcp) - W3C Community Group proposal for a browser API that lets web pages expose tools to agents.
 - [AI2Web](https://github.com/ai2web-foundation/ai2web-spec) - Specification for describing a site's capabilities once and projecting them to MCP, ACP, AP2, and REST.
+- [donecove-ai-search-geo-toolkit](https://github.com/qiaoxutaoa-sketch/donecove-ai-search-geo-toolkit) - Zero-dependency Node.js CLI (Apache-2.0) that evaluates 10 AI crawlers against RFC 9309 robots.txt rules, validates /llms.txt and JSON-LD manifests, and generates 3-tier AI crawler policies.
 
 ## Payments & commerce
 
