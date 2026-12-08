@@ -43,6 +43,7 @@ All entries are open source.
 ## MCP SDKs & servers
 
 - [Apex Platform Genome Radar](https://github.com/pjrpjr/apex-platform-genome-radar) - Zero-dependency MCP & Base Mainnet USDC x402 intelligence radar across Top 116 Agent-Native platforms, S/A/B launches, X video hooks & diff_feed.
+- [Sovereign Tariff Fleet](https://github.com/pjrpjr/sovereign-tariff-fleet) - MIT-licensed Z3 SMT/Optimize customs tariff, 19 U.S.C. § 1313(j)(2) duty-drawback, SAM.gov/EU TED TAA procurement, CIT catalyst, and US FTZ Streamable HTTP MCP server (`https://tariff.fastmesh.dev/mcp`, Official MCP Registry `io.github.pjrpjr/sovereign-tariff-fleet`) with `/llms.txt` and Base Mainnet USDC x402 settlement.
 - [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) - Official Python SDK for building MCP servers and clients.
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) - Official TypeScript SDK for building MCP servers and clients.
 - [MCP C# SDK](https://github.com/modelcontextprotocol/csharp-sdk) - Official C# SDK for MCP, maintained with Microsoft.
