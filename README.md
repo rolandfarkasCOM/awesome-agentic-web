@@ -40,6 +40,8 @@ All entries are open source.
 - [Openbuy](https://github.com/borjasolerme/Openbuy) - Merchant-side SDK that verifies agent signatures (Web Bot Auth, Visa TAP, Mastercard Agent Pay) and ACP, AP2 and UCP checkouts, applies spending limits, and signs a receipt for each payment.
 - [Causal Bazaar](https://github.com/pjrpjr/causal-bazaar) - Open-source HTTP 402 (x402) capability market CLI, Python SDK, and edge bridge with `/llms.txt`, `/.well-known/skills/index.json`, and signed Base Mainnet USDC receipts.
 
+- [IMBA Wallet Agent API & MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) and OpenAPI 3.0.3 (`https://imbawallet.com/openapi/agent.json`) letting autonomous agents issue 3-D Secure virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints.
+
 ## MCP SDKs & servers
 
 - [Apex Platform Genome Radar](https://github.com/pjrpjr/apex-platform-genome-radar) - Zero-dependency MCP & Base Mainnet USDC x402 intelligence radar across Top 116 Agent-Native platforms, S/A/B launches, X video hooks & diff_feed.
