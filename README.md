@@ -39,6 +39,7 @@ All entries are open source.
 - [Stripe Agent Toolkit](https://github.com/stripe/ai) - Stripe's toolkit for adding payments and financial tools to AI agents.
 - [Openbuy](https://github.com/borjasolerme/Openbuy) - Merchant-side SDK that verifies agent signatures (Web Bot Auth, Visa TAP, Mastercard Agent Pay) and ACP, AP2 and UCP checkouts, applies spending limits, and signs a receipt for each payment.
 - [Causal Bazaar](https://github.com/pjrpjr/causal-bazaar) - Open-source HTTP 402 (x402) capability market CLI, Python SDK, and edge bridge with `/llms.txt`, `/.well-known/skills/index.json`, and signed Base Mainnet USDC receipts.
+- [Ledger & Loom Agent Commerce](https://github.com/alexcarney460-hue/ledger-and-loom-agent-commerce) - Zero-dependency Python client and live machine-readable storefront reference (`/.well-known/agent-commerce.json`, `/openapi.json`, `/llms.txt`) supporting Stripe Checkout and Base/Arbitrum/Ethereum USDC settlement.
 
 ## MCP SDKs & servers
 
