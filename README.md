@@ -51,6 +51,8 @@ All entries are open source.
 - [MCP Servers](https://github.com/modelcontextprotocol/servers) - Official reference collection of MCP server implementations.
 - [FastMCP](https://github.com/jlowin/fastmcp) - Fast, Pythonic framework for building MCP servers and clients.
 
+- [Health Vietnam](https://healthvietnam.com/en/ai-agent) - Production AI-native medical library (8 languages) implementing public Streamable-HTTP MCP (`/mcp`), A2A v1.0 (`/.well-known/agent-card.json`), declarative WebMCP calculators (`/en/tools`), OpenAPI 3.1 (`/openapi.json`), ARD, NLWeb `/ask`, and `llms.txt`.
+
 ## Agent frameworks & orchestration
 
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - OpenAI's lightweight framework for building multi-agent workflows.
