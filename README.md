@@ -24,6 +24,7 @@ All entries are open source.
 
 ## Discovery & site manifests
 
+- [money-llms-txt-actor](https://github.com/mheci/money-llms-txt-actor) - Zero-dependency Node 22+ Apify Actor, CLI, and GitHub Action to audit AI-agent readiness and generate `llmstxt.org` `llms.txt` & `llms-full.txt`.
 - [llms.txt](https://github.com/AnswerDotAI/llms-txt) - Proposed `/llms.txt` standard that gives language models a curated, markdown-friendly map of a website.
 - [NLWeb](https://github.com/nlweb-ai/NLWeb) - Reference implementation for turning websites into conversational, agent-queryable endpoints.
 - [WebMCP](https://github.com/webmachinelearning/webmcp) - W3C Community Group proposal for a browser API that lets web pages expose tools to agents.
