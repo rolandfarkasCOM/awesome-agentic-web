@@ -50,6 +50,7 @@ All entries are open source.
 - [MCP Java SDK](https://github.com/modelcontextprotocol/java-sdk) - Official Java SDK for MCP, maintained with Spring AI.
 - [MCP Servers](https://github.com/modelcontextprotocol/servers) - Official reference collection of MCP server implementations.
 - [FastMCP](https://github.com/jlowin/fastmcp) - Fast, Pythonic framework for building MCP servers and clients.
+- [Deadfall Security Active-Defense MCP](https://github.com/alexcarney460-hue/deadfall-security-quickstart) - Remote Streamable HTTP MCP server (`https://deadfallbench-portal.vercel.app/api/mcp`, Official MCP Registry `si.ghostpinelabs/deadfall-security`), `/llms.txt`, `/.well-known/agent-card.json`, and `deadfall-shield` active-defense PR auditor.
 
 ## Agent frameworks & orchestration
 
