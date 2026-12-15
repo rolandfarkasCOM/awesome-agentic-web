@@ -29,6 +29,7 @@ All entries are open source.
 - [WebMCP](https://github.com/webmachinelearning/webmcp) - W3C Community Group proposal for a browser API that lets web pages expose tools to agents.
 - [AI2Web](https://github.com/ai2web-foundation/ai2web-spec) - Specification for describing a site's capabilities once and projecting them to MCP, ACP, AP2, and REST.
 - [donecove-ai-search-geo-toolkit](https://github.com/qiaoxutaoa-sketch/donecove-ai-search-geo-toolkit) - Zero-dependency Node.js CLI (Apache-2.0) that evaluates 10 AI crawlers against RFC 9309 robots.txt rules, validates /llms.txt and JSON-LD manifests, and generates 3-tier AI crawler policies.
+- [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for generating and checking llms.txt files and Schema.org JSON-LD used to describe sites to AI assistants.
 
 ## Payments & commerce
 
