@@ -21,6 +21,7 @@ All entries are open source.
 - [Model Context Protocol](https://github.com/modelcontextprotocol/modelcontextprotocol) - Anthropic's open standard for connecting AI models to tools and data sources.
 - [Agent2Agent (A2A)](https://github.com/a2aproject/A2A) - Open protocol for interoperability between independent AI agents, now under the Linux Foundation.
 - [Agent Protocol](https://github.com/agi-inc/agent-protocol) - Framework-agnostic common interface for interacting with AI agents.
+- [AIL](https://github.com/ail-spec/ail) - Open JSON format proposal for links and QR codes that open a user's own AI assistant with a prefilled, never auto-sent message.
 
 ## Discovery & site manifests
 
