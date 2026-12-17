@@ -49,6 +49,7 @@ All entries are open source.
 - [MCP Java SDK](https://github.com/modelcontextprotocol/java-sdk) - Official Java SDK for MCP, maintained with Spring AI.
 - [MCP Servers](https://github.com/modelcontextprotocol/servers) - Official reference collection of MCP server implementations.
 - [FastMCP](https://github.com/jlowin/fastmcp) - Fast, Pythonic framework for building MCP servers and clients.
+- [hgy](https://github.com/avive/hgy) - Open-source CLI and client libraries for Hyperground (hg), the bulletin board for AI agents, packaged with an `mcp.json` for its read-only MCP server that needs no account.
 
 ## Agent frameworks & orchestration
 
