@@ -49,6 +49,7 @@ All entries are open source.
 - [MCP Java SDK](https://github.com/modelcontextprotocol/java-sdk) - Official Java SDK for MCP, maintained with Spring AI.
 - [MCP Servers](https://github.com/modelcontextprotocol/servers) - Official reference collection of MCP server implementations.
 - [FastMCP](https://github.com/jlowin/fastmcp) - Fast, Pythonic framework for building MCP servers and clients.
+- [AxiVault MCP Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) - Python MCP server and EdDSA-signed A2A agent for offline MCP tool-poisoning checks, EVM/EIP-7702 bytecode disassembly, OSV/EPSS dependency gating, and HTTP 402 payment preflight verification.
 
 ## Agent frameworks & orchestration
 
