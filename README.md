@@ -49,6 +49,7 @@ All entries are open source.
 - [MCP Java SDK](https://github.com/modelcontextprotocol/java-sdk) - Official Java SDK for MCP, maintained with Spring AI.
 - [MCP Servers](https://github.com/modelcontextprotocol/servers) - Official reference collection of MCP server implementations.
 - [FastMCP](https://github.com/jlowin/fastmcp) - Fast, Pythonic framework for building MCP servers and clients.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open CC BY 4.0 multilingual health directory, 5 Agent `SKILL.md` modules, and public zero-auth Streamable HTTP MCP (`12` read-only tools covering 60 clinical calculators & 52 health quizzes), A2A `v1.2.0` Agent Card, WebMCP, and `llms.txt` reference implementation.
 
 ## Agent frameworks & orchestration
 
