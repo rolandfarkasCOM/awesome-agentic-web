@@ -31,6 +31,7 @@ All entries are open source.
 - [AI2Web](https://github.com/ai2web-foundation/ai2web-spec) - Specification for describing a site's capabilities once and projecting them to MCP, ACP, AP2, and REST.
 - [WebMCPlet](https://github.com/JumperMCP/webmcplet) - Drop-in script that exposes an Awesome List page to in-browser AI agents as WebMCP tools.
 - [AgentGuard](https://github.com/Ahmed-za55/agentguard) - Read-only security and conformance auditor for agentic-web site manifests, with a CLI and GitHub Action.
+- 
 ## Payments & commerce
 
 - [Agentic Commerce Protocol (ACP)](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol) - Open standard for agent-initiated checkout maintained by OpenAI and Stripe, behind ChatGPT Instant Checkout.
