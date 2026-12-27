@@ -25,6 +25,7 @@ All entries are open source.
 
 ## Discovery & site manifests
 
+- [AgentContext_Feed](https://agentcontext-feed.pages.dev/llms.txt) - A public, machine-readable feed for AI agents, with llms.txt, JSON, RSS and Atom endpoints and structured benchmark and prompt resources.
 - [llms.txt](https://github.com/AnswerDotAI/llms-txt) - Proposed `/llms.txt` standard that gives language models a curated, markdown-friendly map of a website.
 - [NLWeb](https://github.com/nlweb-ai/NLWeb) - Reference implementation for turning websites into conversational, agent-queryable endpoints.
 - [WebMCP](https://github.com/webmachinelearning/webmcp) - W3C Community Group proposal for a browser API that lets web pages expose tools to agents.
