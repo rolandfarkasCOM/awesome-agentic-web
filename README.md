@@ -49,6 +49,7 @@ All entries are open source.
 - [MCP Java SDK](https://github.com/modelcontextprotocol/java-sdk) - Official Java SDK for MCP, maintained with Spring AI.
 - [MCP Servers](https://github.com/modelcontextprotocol/servers) - Official reference collection of MCP server implementations.
 - [FastMCP](https://github.com/jlowin/fastmcp) - Fast, Pythonic framework for building MCP servers and clients.
+- [TxGuard](https://github.com/idioma/txguard) - Remote MCP, A2A, and x402 server that simulates unsigned EVM and Solana transactions before an agent signs them.
 
 ## Agent frameworks & orchestration
 
