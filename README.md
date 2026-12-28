@@ -30,6 +30,7 @@ All entries are open source.
 - [WebMCP](https://github.com/webmachinelearning/webmcp) - W3C Community Group proposal for a browser API that lets web pages expose tools to agents.
 - [AI2Web](https://github.com/ai2web-foundation/ai2web-spec) - Specification for describing a site's capabilities once and projecting them to MCP, ACP, AP2, and REST.
 - [WebMCPlet](https://github.com/JumperMCP/webmcplet) - Drop-in script that exposes an Awesome List page to in-browser AI agents as WebMCP tools.
+- [agent-ready-templates](https://github.com/emirflux/agent-ready-templates) - 14 copy-paste MIT templates for `/llms.txt`, `Accept: text/markdown` negotiation, JSON-LD, and AI bot telemetry across Next.js, Cloudflare Workers, Shopify, Express, and FastAPI.
 
 ## Payments & commerce
 
